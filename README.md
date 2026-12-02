@@ -92,3 +92,5 @@ Engine's `origin` 65/65).
 
 Supplied by AI Native Solutions — https://www.ai-nativesolutions.com. MIT. SYMB-FER is SYMBEYOND AI LLC's protocol
 (SYMB-FER, SYMBEYOND AI LLC, 2026). Powered by the Konomi architecture, created by Thomas Frumkin.
+
+Draws on Distributed Synthetic Intelligence (DSI): Gary W. Floyd, Lumiea Systems Research Division — ThunderStruck Service LLC — "NEXUS — Distributed Synthetic Intelligence: Architecture, Ethics, and the GEP-Native Mind," 2026. Open Defensive Prior Art (Creative Commons).
